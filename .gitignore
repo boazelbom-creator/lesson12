@@ -33,8 +33,7 @@ token.pickle
 credentials.json
 client_secret*.json
 
-# Output files
-output/*.csv
+# Output files - keep pickle files private but allow CSV exports
 output/*.pickle
 
 # Keep output directory structure
